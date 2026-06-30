@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -s http://localhost:5174/)",
+      "Bash(curl -s \"http://localhost:5174/src/data.js\")",
+      "Bash(python3 gen_locations.py)",
+      "Bash(python3 -c \"import sys; print\\(sys.stdin.buffer.read\\(\\).decode\\('utf-8','replace'\\)\\)\")",
+      "Bash(npm --version)",
+      "Bash(python3 -m pip install pypdf --quiet)",
+      "Bash(npm install *)",
+      "Bash(node -e \"const p = require\\('./node_modules/mammoth/package.json'\\); console.log\\(JSON.stringify\\({main: p.main, browser: p.browser, exports: p.exports, type: p.type}, null, 2\\)\\)\" --input-type=commonjs)",
+      "Bash(netstat -ano)",
+      "Bash(npm run *)",
+      "Bash(kill %1)",
+      "Bash(tasklist /FI \"PID eq 30188\")",
+      "Bash(ps -p 30188 -o pid,comm)",
+      "Bash(cmd.exe /c \"tasklist /FI \\\\\"PID eq 30188\\\\\" /FO CSV 2>&1\")",
+      "Bash(cmd.exe /c \"tasklist /FI \\\\\"PID eq 30188\\\\\"\")",
+      "Bash(cmd.exe /c \"tasklist\")",
+      "Bash(powershell.exe -Command \"Get-NetTCPConnection -LocalPort 5173 | Select-Object LocalAddress,LocalPort,OwningProcess\")",
+      "Bash(powershell.exe -Command \"Get-Process -Id 30188 | Select-Object Id,ProcessName,CommandLine\")",
+      "Bash(powershell.exe -Command \"Stop-Process -Id 30188 -Force\")",
+      "Bash(cd /c/Users/Denis_Chen/roi-calculator && find . -type f -name \"package.json\" -o -name \"*.md\" -o -name \"*.json\" | head -20)",
+      "Bash(powershell -Command ' *)",
+      "Bash(node -e \"const d = require\\('./node_modules/docx'\\); console.log\\(Object.keys\\(d\\).filter\\(k => ['Document','Packer','Paragraph','TextRun','Table','TableRow','TableCell','HeadingLevel','WidthType','ShadingType','PageBreak','BorderStyle'].includes\\(k\\)\\).join\\(', '\\)\\)\")"
+    ]
+  }
+}
